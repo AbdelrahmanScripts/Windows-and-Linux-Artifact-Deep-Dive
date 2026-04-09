@@ -4,4 +4,4 @@
 
 ### 📄 [Comparative Forensics](https://drive.google.com/file/d/1KSfqoj3gO-isvxDLHpWIwKLrTQjY1EZa/view?usp=drive_link)  
 
-### 📄 [Consolidated Forensics Handbook](https://drive.google.com/file/d/1EIe_vTVg3zb-9Njhu1jPuna3cOUszBzb/view?usp=drive_link)
+### 📄 [Consolidated Forensics Handbook](https://drive.google.com/file/d/1PJusy8OLAIrcuPvTf6M01Zc_Qef2CYQs/view)
